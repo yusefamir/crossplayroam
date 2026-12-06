@@ -20,7 +20,7 @@
 // The first account registered with this exact nickname becomes
 // admin level 3. Change it to YOUR nickname, then register it
 // before anyone else does.
-#define OWNER_NAME        "ChangeMe"
+#define OWNER_NAME        "Joseph_Kingsman"
 #define SERVER_NAME       "Crossplay Roam"
 #define SERVER_MODE_TEXT  "Freeroam / Jobs"
 #define START_MONEY       5000
