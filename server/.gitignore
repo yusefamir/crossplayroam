@@ -1,0 +1,3 @@
+*.amx
+server/scriptfiles/*.db
+server/scriptfiles/*.db-journal
